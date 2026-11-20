@@ -7,7 +7,7 @@ Practice projects from my web development learning journey.
 ## Projects
 
 | Date       | Project                   | Business / Site Type | What it covers                                                  |
-| ---------- | ------------------------- | -------------------- | ----------------------------------------------------------------|
+| ---------- | ------------------------- | -------------------- | --------------------------------------------------------------- |
 | 2026-07-30 | dog-walking-services      | Dog Walking Service  | Service cards, basic page structure, CSS styling                |
 | 2026-08-06 | hardware-store-layout     | Hardware Store       | Card layouts, spacing, alignment, page structure                |
 | 2026-08-12 | fictional-grounds         | Coffee Shop          | Navigation, cards, footer, full-page layout                     |
@@ -22,10 +22,12 @@ Practice projects from my web development learning journey.
 | 2026-11-02 | bowling-alley-checkout    | Bowling Alley        | Functions, booleans, membership pricing, discounts, local scope |
 | 2026-11-06 | pet-boarding-booking      | Pet Boarding         | Scope, booleans, discounts, functions, bookings, running totals |
 | 2026-11-13 | summit-climbing           | Climbing Gym         | Functions, logical operators, booleans, age checks, daily total |
+| 2026-11-19 | copper-kettle             | Coffee Shop Waitlist | Arrays, indexing, includes, push/pop, positions, wait times     |
+
 
 ## Current Focus
 
-- JavaScript fundamentalssta
+- JavaScript fundamentals
 - Variables, data types, and operators
 - User input with prompts and output with alerts
 - Conditionals and comparison operators
